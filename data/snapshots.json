@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T03:51:08.910244+00:00",
+  "updated_at": "2026-12-01T11:21:44.932604+00:00",
   "servers": {
     "139": [
       {
@@ -37927,6 +37927,813 @@
             "player": "Alexsess",
             "tag": "[NICE]",
             "power": 62666092,
+            "power_delta": null,
+            "rank_change": null
+          }
+        ]
+      },
+      {
+        "captured_at": "2026-12-01T11:21:44.932604+00:00",
+        "server_id": 139,
+        "source_url": "https://lastasylum.gg/en/leaderboard/servers/139/heroes",
+        "rows": [
+          {
+            "rank": 1,
+            "player": "망고●Mango",
+            "tag": "[HUG]",
+            "power": 118180068,
+            "power_delta": -107,
+            "rank_change": 0
+          },
+          {
+            "rank": 2,
+            "player": "리빙아마도",
+            "tag": "[HUG]",
+            "power": 115789442,
+            "power_delta": 1315085,
+            "rank_change": 0
+          },
+          {
+            "rank": 3,
+            "player": "ZETTY",
+            "tag": "[HUG]",
+            "power": 115377013,
+            "power_delta": 941703,
+            "rank_change": 0
+          },
+          {
+            "rank": 4,
+            "player": "転生してもタカダだった件",
+            "tag": "[JOKA]",
+            "power": 112025401,
+            "power_delta": 1434765,
+            "rank_change": 1
+          },
+          {
+            "rank": 5,
+            "player": "꼬질꼬질",
+            "tag": "[TOK]",
+            "power": 111922110,
+            "power_delta": 40387,
+            "rank_change": -1
+          },
+          {
+            "rank": 6,
+            "player": "현생이중요",
+            "tag": "[TOK]",
+            "power": 106314916,
+            "power_delta": -104715,
+            "rank_change": 0
+          },
+          {
+            "rank": 7,
+            "player": "レインコート",
+            "tag": "[JOKA]",
+            "power": 105227389,
+            "power_delta": 596347,
+            "rank_change": 0
+          },
+          {
+            "rank": 8,
+            "player": "こいにゅ",
+            "tag": "[JOKA]",
+            "power": 103887976,
+            "power_delta": 564851,
+            "rank_change": 0
+          },
+          {
+            "rank": 9,
+            "player": "치아뿌라",
+            "tag": "[HUG]",
+            "power": 100401186,
+            "power_delta": 154780,
+            "rank_change": 0
+          },
+          {
+            "rank": 10,
+            "player": "쫌쪼미",
+            "tag": "[TOK]",
+            "power": 96614534,
+            "power_delta": 79844,
+            "rank_change": 1
+          },
+          {
+            "rank": 11,
+            "player": "転生したらウンコでした",
+            "tag": "[NAGI]",
+            "power": 95925985,
+            "power_delta": -646331,
+            "rank_change": -1
+          },
+          {
+            "rank": 12,
+            "player": "샤⃢갈",
+            "tag": "[ioi]",
+            "power": 95765699,
+            "power_delta": 0,
+            "rank_change": 0
+          },
+          {
+            "rank": 13,
+            "player": "란란즈•RanRanz",
+            "tag": "[HUG]",
+            "power": 94478829,
+            "power_delta": 633999,
+            "rank_change": 1
+          },
+          {
+            "rank": 14,
+            "player": "Giveit",
+            "tag": "[HUG]",
+            "power": 94228621,
+            "power_delta": 345203,
+            "rank_change": -1
+          },
+          {
+            "rank": 15,
+            "player": "HANBANDO",
+            "tag": "[TOK]",
+            "power": 92783104,
+            "power_delta": 495368,
+            "rank_change": 0
+          },
+          {
+            "rank": 16,
+            "player": "식집사",
+            "tag": "[TOK]",
+            "power": 90406590,
+            "power_delta": 177372,
+            "rank_change": 0
+          },
+          {
+            "rank": 17,
+            "player": "もちくる",
+            "tag": "[GTk]",
+            "power": 87513237,
+            "power_delta": 283805,
+            "rank_change": 0
+          },
+          {
+            "rank": 18,
+            "player": "낭만DOCTOR",
+            "tag": "[TOK]",
+            "power": 86575232,
+            "power_delta": 123451,
+            "rank_change": 0
+          },
+          {
+            "rank": 19,
+            "player": "KyTy3oB",
+            "tag": "[Z0V]",
+            "power": 86349936,
+            "power_delta": 272589,
+            "rank_change": 0
+          },
+          {
+            "rank": 20,
+            "player": "Unklfnkl",
+            "tag": "[BST]",
+            "power": 85935998,
+            "power_delta": 641112,
+            "rank_change": 3
+          },
+          {
+            "rank": 21,
+            "player": "소⃢풍Picnic",
+            "tag": "[HUG]",
+            "power": 85870970,
+            "power_delta": 0,
+            "rank_change": -1
+          },
+          {
+            "rank": 22,
+            "player": "딸⃢바MILK",
+            "tag": "[HUG]",
+            "power": 85810856,
+            "power_delta": 245318,
+            "rank_change": -1
+          },
+          {
+            "rank": 23,
+            "player": "눈오는밤҉snow",
+            "tag": "[TOK]",
+            "power": 85616181,
+            "power_delta": 225726,
+            "rank_change": -1
+          },
+          {
+            "rank": 24,
+            "player": "릴⃢리LILY",
+            "tag": "[HUG]",
+            "power": 85248014,
+            "power_delta": 222206,
+            "rank_change": 0
+          },
+          {
+            "rank": 25,
+            "player": "はむはむ はむすたー",
+            "tag": "[JOKA]",
+            "power": 83822113,
+            "power_delta": 981779,
+            "rank_change": 1
+          },
+          {
+            "rank": 26,
+            "player": "ラクター",
+            "tag": "[NAGI]",
+            "power": 83581521,
+            "power_delta": 220770,
+            "rank_change": -1
+          },
+          {
+            "rank": 27,
+            "player": "TüRKeR",
+            "tag": "[HUG]",
+            "power": 81516655,
+            "power_delta": -29372,
+            "rank_change": 0
+          },
+          {
+            "rank": 28,
+            "player": "とらっぺ",
+            "tag": "[NAGI]",
+            "power": 81208586,
+            "power_delta": 409360,
+            "rank_change": 0
+          },
+          {
+            "rank": 29,
+            "player": "konsta",
+            "tag": "[BST]",
+            "power": 80258307,
+            "power_delta": 282672,
+            "rank_change": 0
+          },
+          {
+            "rank": 30,
+            "player": "БоеваяЗая",
+            "tag": "[NICE]",
+            "power": 79652715,
+            "power_delta": 684804,
+            "rank_change": 1
+          },
+          {
+            "rank": 31,
+            "player": "isBack",
+            "tag": "[HUG]",
+            "power": 79442673,
+            "power_delta": 329072,
+            "rank_change": -1
+          },
+          {
+            "rank": 32,
+            "player": "きょうへい",
+            "tag": "[JOKA]",
+            "power": 79069334,
+            "power_delta": 134554,
+            "rank_change": 0
+          },
+          {
+            "rank": 33,
+            "player": "⃠わたぬき",
+            "tag": "[MFC]",
+            "power": 78739219,
+            "power_delta": 226707,
+            "rank_change": 1
+          },
+          {
+            "rank": 34,
+            "player": "생강양°ginger",
+            "tag": "[HUG]",
+            "power": 78696081,
+            "power_delta": 326337,
+            "rank_change": 1
+          },
+          {
+            "rank": 35,
+            "player": "つきみやび",
+            "tag": "[JOKA]",
+            "power": 78618987,
+            "power_delta": 49208,
+            "rank_change": -2
+          },
+          {
+            "rank": 36,
+            "player": "鋼太郎-KOTARO-",
+            "tag": "[JOKA]",
+            "power": 78587663,
+            "power_delta": 404674,
+            "rank_change": 0
+          },
+          {
+            "rank": 37,
+            "player": "미⃢밍MiMing",
+            "tag": "",
+            "power": 77822080,
+            "power_delta": 0,
+            "rank_change": 0
+          },
+          {
+            "rank": 38,
+            "player": "エイボル",
+            "tag": "[JOKA]",
+            "power": 76583101,
+            "power_delta": 209958,
+            "rank_change": 0
+          },
+          {
+            "rank": 39,
+            "player": "파천V",
+            "tag": "[HUG]",
+            "power": 76132777,
+            "power_delta": 267801,
+            "rank_change": 0
+          },
+          {
+            "rank": 40,
+            "player": "AeroK",
+            "tag": "[HUG]",
+            "power": 76109220,
+            "power_delta": 319466,
+            "rank_change": 0
+          },
+          {
+            "rank": 41,
+            "player": "MissRill",
+            "tag": "[TOK]",
+            "power": 75424615,
+            "power_delta": 108286,
+            "rank_change": 1
+          },
+          {
+            "rank": 42,
+            "player": "Hing°",
+            "tag": "[MFC]",
+            "power": 74896809,
+            "power_delta": -888580,
+            "rank_change": -1
+          },
+          {
+            "rank": 43,
+            "player": "Saylok",
+            "tag": "[TOK]",
+            "power": 74562801,
+            "power_delta": 115752,
+            "rank_change": 0
+          },
+          {
+            "rank": 44,
+            "player": "체리맛사과",
+            "tag": "[HUG]",
+            "power": 74499700,
+            "power_delta": 504446,
+            "rank_change": 0
+          },
+          {
+            "rank": 45,
+            "player": "紫雲清夏-sumika-",
+            "tag": "[MFC]",
+            "power": 73997273,
+            "power_delta": 29717,
+            "rank_change": 0
+          },
+          {
+            "rank": 46,
+            "player": "WeirdBeårdxX",
+            "tag": "[TOK]",
+            "power": 73836976,
+            "power_delta": 207139,
+            "rank_change": 1
+          },
+          {
+            "rank": 47,
+            "player": "인스파⃤",
+            "tag": "[HUG]",
+            "power": 73835779,
+            "power_delta": 44631,
+            "rank_change": -1
+          },
+          {
+            "rank": 48,
+            "player": "Caspius",
+            "tag": "[TOK]",
+            "power": 73343018,
+            "power_delta": 161237,
+            "rank_change": 0
+          },
+          {
+            "rank": 49,
+            "player": "무욕",
+            "tag": "[HUG]",
+            "power": 72982344,
+            "power_delta": 93467,
+            "rank_change": 0
+          },
+          {
+            "rank": 50,
+            "player": "Furkancnsz61",
+            "tag": "[TOK]",
+            "power": 72982324,
+            "power_delta": 166268,
+            "rank_change": 0
+          },
+          {
+            "rank": 51,
+            "player": "공불",
+            "tag": "[HUG]",
+            "power": 72771862,
+            "power_delta": 79421,
+            "rank_change": 0
+          },
+          {
+            "rank": 52,
+            "player": "Trusishka",
+            "tag": "[NICE]",
+            "power": 72690808,
+            "power_delta": 277266,
+            "rank_change": 2
+          },
+          {
+            "rank": 53,
+            "player": "猫シップ",
+            "tag": "[GTk]",
+            "power": 72650292,
+            "power_delta": 0,
+            "rank_change": -1
+          },
+          {
+            "rank": 54,
+            "player": "Furkan61",
+            "tag": "[TOK]",
+            "power": 72551854,
+            "power_delta": 15139,
+            "rank_change": -1
+          },
+          {
+            "rank": 55,
+            "player": "LadyMcDeath",
+            "tag": "[TOK]",
+            "power": 72507041,
+            "power_delta": 200229,
+            "rank_change": 0
+          },
+          {
+            "rank": 56,
+            "player": "Hhaha🩵",
+            "tag": "[TOK]",
+            "power": 71495686,
+            "power_delta": 439226,
+            "rank_change": 0
+          },
+          {
+            "rank": 57,
+            "player": "マキノ",
+            "tag": "[JOKA]",
+            "power": 70890518,
+            "power_delta": 11326,
+            "rank_change": 0
+          },
+          {
+            "rank": 58,
+            "player": "ХанаЧеловечки",
+            "tag": "[Z0V]",
+            "power": 70833315,
+            "power_delta": 497573,
+            "rank_change": 3
+          },
+          {
+            "rank": 59,
+            "player": "로⃢탄",
+            "tag": "[HUG]",
+            "power": 70706624,
+            "power_delta": 494370,
+            "rank_change": 3
+          },
+          {
+            "rank": 60,
+            "player": "ReiB",
+            "tag": "[REI]",
+            "power": 70640645,
+            "power_delta": 42033,
+            "rank_change": -2
+          },
+          {
+            "rank": 61,
+            "player": "Miklaus",
+            "tag": "[Z0V]",
+            "power": 70491384,
+            "power_delta": 134116,
+            "rank_change": -1
+          },
+          {
+            "rank": 62,
+            "player": "monologue-포세",
+            "tag": "[HUG]",
+            "power": 70397874,
+            "power_delta": 0,
+            "rank_change": -3
+          },
+          {
+            "rank": 63,
+            "player": "杜の都-Miyako",
+            "tag": "[HUG]",
+            "power": 69420088,
+            "power_delta": 351660,
+            "rank_change": 0
+          },
+          {
+            "rank": 64,
+            "player": "АрЧИ",
+            "tag": "[Z0V]",
+            "power": 69255232,
+            "power_delta": 213375,
+            "rank_change": 0
+          },
+          {
+            "rank": 65,
+            "player": "테르다온",
+            "tag": "",
+            "power": 68524257,
+            "power_delta": 0,
+            "rank_change": 0
+          },
+          {
+            "rank": 66,
+            "player": "sas4",
+            "tag": "[ttco]",
+            "power": 68513413,
+            "power_delta": 0,
+            "rank_change": 0
+          },
+          {
+            "rank": 67,
+            "player": "moniak06",
+            "tag": "[BST]",
+            "power": 68332953,
+            "power_delta": 372610,
+            "rank_change": 1
+          },
+          {
+            "rank": 68,
+            "player": "葉っぱ隊隊長",
+            "tag": "[NAGI]",
+            "power": 68263611,
+            "power_delta": 451113,
+            "rank_change": 1
+          },
+          {
+            "rank": 69,
+            "player": "확실이사살",
+            "tag": "",
+            "power": 67700964,
+            "power_delta": 0,
+            "rank_change": 1
+          },
+          {
+            "rank": 70,
+            "player": "kozy",
+            "tag": "[NAGI]",
+            "power": 67516287,
+            "power_delta": 342173,
+            "rank_change": 2
+          },
+          {
+            "rank": 71,
+            "player": "がぜる-Gazelle",
+            "tag": "[PxC]",
+            "power": 67436886,
+            "power_delta": -939254,
+            "rank_change": -4
+          },
+          {
+            "rank": 72,
+            "player": "ㆍAKIRAㆍ",
+            "tag": "[HUG]",
+            "power": 67285943,
+            "power_delta": 293731,
+            "rank_change": 2
+          },
+          {
+            "rank": 73,
+            "player": "Azacel",
+            "tag": "",
+            "power": 67244708,
+            "power_delta": 0,
+            "rank_change": -2
+          },
+          {
+            "rank": 74,
+            "player": "GREMLiN",
+            "tag": "[HUG]",
+            "power": 67055649,
+            "power_delta": 6584,
+            "rank_change": -1
+          },
+          {
+            "rank": 75,
+            "player": "Мих82",
+            "tag": "[HUG]",
+            "power": 66924825,
+            "power_delta": 580416,
+            "rank_change": 2
+          },
+          {
+            "rank": 76,
+            "player": "DrunkenㆍTiger⃤",
+            "tag": "[HUG]",
+            "power": 66896891,
+            "power_delta": 333351,
+            "rank_change": 0
+          },
+          {
+            "rank": 77,
+            "player": "モソモソ",
+            "tag": "[NAGI]",
+            "power": 66719359,
+            "power_delta": 88823,
+            "rank_change": -2
+          },
+          {
+            "rank": 78,
+            "player": "Rease",
+            "tag": "[JOKA]",
+            "power": 66410140,
+            "power_delta": 297926,
+            "rank_change": 0
+          },
+          {
+            "rank": 79,
+            "player": "Паяц",
+            "tag": "[NICE]",
+            "power": 66085263,
+            "power_delta": 24915,
+            "rank_change": 0
+          },
+          {
+            "rank": 80,
+            "player": "Пианист",
+            "tag": "[NICE]",
+            "power": 65950006,
+            "power_delta": 334720,
+            "rank_change": 2
+          },
+          {
+            "rank": 81,
+            "player": "ツリメのいい小娘",
+            "tag": "[PxC]",
+            "power": 65903742,
+            "power_delta": 1066425,
+            "rank_change": 6
+          },
+          {
+            "rank": 82,
+            "player": "ウサキチ",
+            "tag": "[JOKA]",
+            "power": 65817717,
+            "power_delta": 438511,
+            "rank_change": 2
+          },
+          {
+            "rank": 83,
+            "player": "SSOK●",
+            "tag": "[MBG]",
+            "power": 65707561,
+            "power_delta": 117935,
+            "rank_change": 0
+          },
+          {
+            "rank": 84,
+            "player": "あき0811",
+            "tag": "[JOKA]",
+            "power": 65697720,
+            "power_delta": 41229,
+            "rank_change": -4
+          },
+          {
+            "rank": 85,
+            "player": "나무아멘타불",
+            "tag": "[HUG]",
+            "power": 65690593,
+            "power_delta": 49453,
+            "rank_change": -4
+          },
+          {
+            "rank": 86,
+            "player": "Hollyna",
+            "tag": "[TOK]",
+            "power": 65363866,
+            "power_delta": 22058,
+            "rank_change": -1
+          },
+          {
+            "rank": 87,
+            "player": "코코°",
+            "tag": "[HUG]",
+            "power": 65171899,
+            "power_delta": 195053,
+            "rank_change": -1
+          },
+          {
+            "rank": 88,
+            "player": "きたあかり",
+            "tag": "[JOKA]",
+            "power": 64545612,
+            "power_delta": 529550,
+            "rank_change": 2
+          },
+          {
+            "rank": 89,
+            "player": "HARRIER01",
+            "tag": "[JOKA]",
+            "power": 64542088,
+            "power_delta": 452348,
+            "rank_change": 0
+          },
+          {
+            "rank": 90,
+            "player": "ダリヤ",
+            "tag": "",
+            "power": 64323655,
+            "power_delta": 0,
+            "rank_change": -2
+          },
+          {
+            "rank": 91,
+            "player": "タクオジ",
+            "tag": "[AGQy]",
+            "power": 63754794,
+            "power_delta": 101534,
+            "rank_change": 0
+          },
+          {
+            "rank": 92,
+            "player": "AviRox",
+            "tag": "[NICE]",
+            "power": 63674677,
+            "power_delta": 220850,
+            "rank_change": 1
+          },
+          {
+            "rank": 93,
+            "player": "Лeдeнeц",
+            "tag": "[Z0V]",
+            "power": 63489030,
+            "power_delta": 315318,
+            "rank_change": 3
+          },
+          {
+            "rank": 94,
+            "player": "雷帝☆フェイト-T",
+            "tag": "[CMR]",
+            "power": 63403975,
+            "power_delta": 81252,
+            "rank_change": 0
+          },
+          {
+            "rank": 95,
+            "player": "くまえり",
+            "tag": "[PxC]",
+            "power": 63390603,
+            "power_delta": 189729,
+            "rank_change": 0
+          },
+          {
+            "rank": 96,
+            "player": "PearlFlame",
+            "tag": "[NICE]",
+            "power": 63073145,
+            "power_delta": 194885,
+            "rank_change": 1
+          },
+          {
+            "rank": 97,
+            "player": "omemetenten",
+            "tag": "[PxC]",
+            "power": 62973555,
+            "power_delta": 171566,
+            "rank_change": 1
+          },
+          {
+            "rank": 98,
+            "player": "GiòGiòRome",
+            "tag": "[TOK]",
+            "power": 62842937,
+            "power_delta": 154008,
+            "rank_change": 1
+          },
+          {
+            "rank": 99,
+            "player": "Alexsess",
+            "tag": "[NICE]",
+            "power": 62735317,
+            "power_delta": 69225,
+            "rank_change": 1
+          },
+          {
+            "rank": 100,
+            "player": "설표",
+            "tag": "[TOK]",
+            "power": 62734062,
             "power_delta": null,
             "rank_change": null
           }
