@@ -1,7 +1,7 @@
 {
   "version": 1,
   "server_id": 139,
-  "updated_at": "2026-12-10T17:48:59.233083+00:00",
+  "updated_at": "2026-12-11T19:06:04.204564+00:00",
   "scope_note": "집계는 공개 랭킹 페이지에서 수집된 플레이어만 포함합니다. 전체 길드 전투력으로 단정할 수 없습니다.",
   "snapshots": [
     {
@@ -36958,6 +36958,652 @@
             }
           ],
           "rank": 17
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "captured_at": "2026-12-11T19:06:04.204564+00:00",
+      "server_id": 139,
+      "source_url": "https://lastasylum.gg/en/leaderboard/servers/139/heroes",
+      "source_player_count": 100,
+      "tracked_total_power": 7925178919,
+      "guild_count": 15,
+      "guilds": [
+        {
+          "tag": "[HUG]",
+          "total_power": 2039099140,
+          "player_count": 24,
+          "share_percent": 25.7294,
+          "players": [
+            {
+              "rank": 1,
+              "player": "망고●Mango",
+              "power": 120000369
+            },
+            {
+              "rank": 2,
+              "player": "ZETTY",
+              "power": 118326581
+            },
+            {
+              "rank": 3,
+              "player": "리빙아마도",
+              "power": 117990816
+            },
+            {
+              "rank": 9,
+              "player": "치아뿌라",
+              "power": 102046724
+            },
+            {
+              "rank": 11,
+              "player": "Giveit",
+              "power": 96916780
+            },
+            {
+              "rank": 13,
+              "player": "란란즈•RanRanz",
+              "power": 95436170
+            },
+            {
+              "rank": 21,
+              "player": "릴⃢리LILY",
+              "power": 88749448
+            },
+            {
+              "rank": 23,
+              "player": "딸⃢바MILK",
+              "power": 87309274
+            },
+            {
+              "rank": 26,
+              "player": "TüRKeR",
+              "power": 86639193
+            },
+            {
+              "rank": 27,
+              "player": "소⃢풍Picnic",
+              "power": 85870970
+            },
+            {
+              "rank": 28,
+              "player": "isBack",
+              "power": 83734540
+            },
+            {
+              "rank": 33,
+              "player": "생강양°ginger",
+              "power": 81131181
+            },
+            {
+              "rank": 35,
+              "player": "파천V",
+              "power": 80608224
+            },
+            {
+              "rank": 36,
+              "player": "AeroK",
+              "power": 80508405
+            },
+            {
+              "rank": 44,
+              "player": "인스파⃤",
+              "power": 76648372
+            },
+            {
+              "rank": 45,
+              "player": "공불",
+              "power": 76250283
+            },
+            {
+              "rank": 52,
+              "player": "무욕",
+              "power": 74429712
+            },
+            {
+              "rank": 62,
+              "player": "로⃢탄",
+              "power": 72198290
+            },
+            {
+              "rank": 64,
+              "player": "GamblerㆍTiger⃤",
+              "power": 71106892
+            },
+            {
+              "rank": 72,
+              "player": "GREMLiN",
+              "power": 69147840
+            },
+            {
+              "rank": 73,
+              "player": "Мих82",
+              "power": 69115985
+            },
+            {
+              "rank": 74,
+              "player": "ㆍAKIRAㆍ",
+              "power": 68922281
+            },
+            {
+              "rank": 78,
+              "player": "나무아멘타불",
+              "power": 68182313
+            },
+            {
+              "rank": 80,
+              "player": "코코°",
+              "power": 67828497
+            }
+          ],
+          "rank": 1
+        },
+        {
+          "tag": "[TOK]",
+          "total_power": 1420965803,
+          "player_count": 17,
+          "share_percent": 17.9298,
+          "players": [
+            {
+              "rank": 5,
+              "player": "꼬질꼬질",
+              "power": 112436623
+            },
+            {
+              "rank": 7,
+              "player": "현생이중요",
+              "power": 106469876
+            },
+            {
+              "rank": 10,
+              "player": "쫌쪼미",
+              "power": 98098853
+            },
+            {
+              "rank": 15,
+              "player": "HANBANDO",
+              "power": 93906404
+            },
+            {
+              "rank": 16,
+              "player": "식집사",
+              "power": 91621935
+            },
+            {
+              "rank": 19,
+              "player": "낭만DOCTOR",
+              "power": 89694920
+            },
+            {
+              "rank": 25,
+              "player": "눈오는밤҉snow",
+              "power": 86714625
+            },
+            {
+              "rank": 39,
+              "player": "MissRill",
+              "power": 79168504
+            },
+            {
+              "rank": 46,
+              "player": "Hhaha🩵",
+              "power": 76194923
+            },
+            {
+              "rank": 47,
+              "player": "Saylok",
+              "power": 76015301
+            },
+            {
+              "rank": 50,
+              "player": "WeirdBeårdxX",
+              "power": 74963315
+            },
+            {
+              "rank": 53,
+              "player": "Furkancnsz61",
+              "power": 74337792
+            },
+            {
+              "rank": 54,
+              "player": "LadyMcDeath",
+              "power": 74221385
+            },
+            {
+              "rank": 55,
+              "player": "Caspius",
+              "power": 74182051
+            },
+            {
+              "rank": 56,
+              "player": "Furkan61",
+              "power": 73451756
+            },
+            {
+              "rank": 63,
+              "player": "Miyako--ICU--",
+              "power": 71699121
+            },
+            {
+              "rank": 81,
+              "player": "Hollyna",
+              "power": 67788419
+            }
+          ],
+          "rank": 2
+        },
+        {
+          "tag": "[JOKA]",
+          "total_power": 1151770293,
+          "player_count": 14,
+          "share_percent": 14.5331,
+          "players": [
+            {
+              "rank": 4,
+              "player": "転生してもタカダだった件",
+              "power": 117095379
+            },
+            {
+              "rank": 6,
+              "player": "レインコート",
+              "power": 108438802
+            },
+            {
+              "rank": 8,
+              "player": "こいにゅ",
+              "power": 106341525
+            },
+            {
+              "rank": 24,
+              "player": "はむはむ はむすたー",
+              "power": 87104518
+            },
+            {
+              "rank": 31,
+              "player": "鋼太郎-KOTARO-",
+              "power": 81770036
+            },
+            {
+              "rank": 32,
+              "player": "きょうへい",
+              "power": 81543112
+            },
+            {
+              "rank": 37,
+              "player": "つきみやび",
+              "power": 80195510
+            },
+            {
+              "rank": 40,
+              "player": "エイボル",
+              "power": 78839777
+            },
+            {
+              "rank": 49,
+              "player": "マキノ",
+              "power": 75649549
+            },
+            {
+              "rank": 83,
+              "player": "Rease",
+              "power": 67491694
+            },
+            {
+              "rank": 87,
+              "player": "ウサキチ",
+              "power": 67185082
+            },
+            {
+              "rank": 88,
+              "player": "あき0811",
+              "power": 67127006
+            },
+            {
+              "rank": 90,
+              "player": "HARRIER01",
+              "power": 66706992
+            },
+            {
+              "rank": 93,
+              "player": "きたあかり",
+              "power": 66281311
+            }
+          ],
+          "rank": 3
+        },
+        {
+          "tag": "[NICE]",
+          "total_power": 559079617,
+          "player_count": 8,
+          "share_percent": 7.0545,
+          "players": [
+            {
+              "rank": 30,
+              "player": "БоеваяЗая",
+              "power": 82092608
+            },
+            {
+              "rank": 41,
+              "player": "Trusishka",
+              "power": 78166618
+            },
+            {
+              "rank": 66,
+              "player": "Паяц",
+              "power": 70419144
+            },
+            {
+              "rank": 84,
+              "player": "Пианист",
+              "power": 67457836
+            },
+            {
+              "rank": 94,
+              "player": "AviRox",
+              "power": 65978269
+            },
+            {
+              "rank": 96,
+              "player": "WESLANDER",
+              "power": 65301184
+            },
+            {
+              "rank": 99,
+              "player": "n51g",
+              "power": 64879569
+            },
+            {
+              "rank": 100,
+              "player": "PearlFlame",
+              "power": 64784389
+            }
+          ],
+          "rank": 4
+        },
+        {
+          "tag": "(무소속/태그 없음)",
+          "total_power": 494702996,
+          "player_count": 7,
+          "share_percent": 6.2422,
+          "players": [
+            {
+              "rank": 42,
+              "player": "미⃢밍MiMing",
+              "power": 77822080
+            },
+            {
+              "rank": 51,
+              "player": "체리맛사과",
+              "power": 74499700
+            },
+            {
+              "rank": 67,
+              "player": "monologue-포세",
+              "power": 70397874
+            },
+            {
+              "rank": 76,
+              "player": "테르다온",
+              "power": 68524257
+            },
+            {
+              "rank": 77,
+              "player": "sas4",
+              "power": 68513413
+            },
+            {
+              "rank": 82,
+              "player": "확실이사살",
+              "power": 67700964
+            },
+            {
+              "rank": 86,
+              "player": "Azacel",
+              "power": 67244708
+            }
+          ],
+          "rank": 5
+        },
+        {
+          "tag": "[NAGI]",
+          "total_power": 475670303,
+          "player_count": 6,
+          "share_percent": 6.002,
+          "players": [
+            {
+              "rank": 12,
+              "player": "転生したらウンコでした",
+              "power": 96699361
+            },
+            {
+              "rank": 22,
+              "player": "ラクター",
+              "power": 87915333
+            },
+            {
+              "rank": 29,
+              "player": "とらっぺ",
+              "power": 83294204
+            },
+            {
+              "rank": 70,
+              "player": "葉っぱ隊隊長",
+              "power": 69673931
+            },
+            {
+              "rank": 71,
+              "player": "kozy",
+              "power": 69289363
+            },
+            {
+              "rank": 75,
+              "player": "モソモソ",
+              "power": 68798111
+            }
+          ],
+          "rank": 6
+        },
+        {
+          "tag": "[Z0V]",
+          "total_power": 437373096,
+          "player_count": 6,
+          "share_percent": 5.5188,
+          "players": [
+            {
+              "rank": 18,
+              "player": "KyTy3oB",
+              "power": 89731961
+            },
+            {
+              "rank": 58,
+              "player": "Miklaus",
+              "power": 72708656
+            },
+            {
+              "rank": 61,
+              "player": "ХанаЧеловечки",
+              "power": 72359677
+            },
+            {
+              "rank": 65,
+              "player": "АрЧИ",
+              "power": 70421538
+            },
+            {
+              "rank": 89,
+              "player": "Лeдeнeц",
+              "power": 67093105
+            },
+            {
+              "rank": 98,
+              "player": "Mihail99S",
+              "power": 65058159
+            }
+          ],
+          "rank": 7
+        },
+        {
+          "tag": "[BST]",
+          "total_power": 308229236,
+          "player_count": 4,
+          "share_percent": 3.8892,
+          "players": [
+            {
+              "rank": 17,
+              "player": "Unklfnkl",
+              "power": 90710291
+            },
+            {
+              "rank": 34,
+              "player": "konsta",
+              "power": 81035617
+            },
+            {
+              "rank": 68,
+              "player": "moniak06",
+              "power": 70086873
+            },
+            {
+              "rank": 92,
+              "player": "zarekti",
+              "power": 66396455
+            }
+          ],
+          "rank": 8
+        },
+        {
+          "tag": "[GTk]",
+          "total_power": 234652929,
+          "player_count": 3,
+          "share_percent": 2.9609,
+          "players": [
+            {
+              "rank": 20,
+              "player": "もちくる",
+              "power": 89407576
+            },
+            {
+              "rank": 59,
+              "player": "猫シップ",
+              "power": 72650292
+            },
+            {
+              "rank": 60,
+              "player": "がぜる-Gazelle",
+              "power": 72595061
+            }
+          ],
+          "rank": 9
+        },
+        {
+          "tag": "[MFC]",
+          "total_power": 233223109,
+          "player_count": 3,
+          "share_percent": 2.9428,
+          "players": [
+            {
+              "rank": 38,
+              "player": "⃠わたぬき",
+              "power": 80045794
+            },
+            {
+              "rank": 43,
+              "player": "Hing°",
+              "power": 77425751
+            },
+            {
+              "rank": 48,
+              "player": "紫雲清夏-sumika-",
+              "power": 75751564
+            }
+          ],
+          "rank": 10
+        },
+        {
+          "tag": "[PxC]",
+          "total_power": 198851049,
+          "player_count": 3,
+          "share_percent": 2.5091,
+          "players": [
+            {
+              "rank": 79,
+              "player": "ツリメのいい小娘",
+              "power": 67997966
+            },
+            {
+              "rank": 95,
+              "player": "kumaaaa",
+              "power": 65666362
+            },
+            {
+              "rank": 97,
+              "player": "くまえり",
+              "power": 65186721
+            }
+          ],
+          "rank": 11
+        },
+        {
+          "tag": "[MBG]",
+          "total_power": 136460746,
+          "player_count": 2,
+          "share_percent": 1.7219,
+          "players": [
+            {
+              "rank": 69,
+              "player": "SSOK●",
+              "power": 69973354
+            },
+            {
+              "rank": 91,
+              "player": "Lyclops",
+              "power": 66487392
+            }
+          ],
+          "rank": 12
+        },
+        {
+          "tag": "[ioi]",
+          "total_power": 94972371,
+          "player_count": 1,
+          "share_percent": 1.1984,
+          "players": [
+            {
+              "rank": 14,
+              "player": "샤⃢갈",
+              "power": 94972371
+            }
+          ],
+          "rank": 13
+        },
+        {
+          "tag": "[REI]",
+          "total_power": 72806548,
+          "player_count": 1,
+          "share_percent": 0.9187,
+          "players": [
+            {
+              "rank": 57,
+              "player": "ReiB",
+              "power": 72806548
+            }
+          ],
+          "rank": 14
+        },
+        {
+          "tag": "[AGQy]",
+          "total_power": 67321683,
+          "player_count": 1,
+          "share_percent": 0.8495,
+          "players": [
+            {
+              "rank": 85,
+              "player": "タクオジ",
+              "power": 67321683
+            }
+          ],
+          "rank": 15
         }
       ]
     }
