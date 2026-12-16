@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-15T16:19:16.011147+00:00",
+  "updated_at": "2026-12-16T10:00:37.448473+00:00",
   "servers": {
     "139": [
       {
@@ -48424,7 +48424,7 @@
         ]
       },
       {
-        "captured_at": "2026-12-15T16:19:16.011147+00:00",
+        "captured_at": "2026-12-16T10:00:37.448473+00:00",
         "server_id": 139,
         "source_url": "https://lastasylum.gg/en/leaderboard/servers/139/heroes",
         "rows": [
