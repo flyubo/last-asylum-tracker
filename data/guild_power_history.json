@@ -1,7 +1,7 @@
 {
   "version": 1,
   "server_id": 139,
-  "updated_at": "2026-12-15T22:44:16.236870+00:00",
+  "updated_at": "2026-12-16T14:00:16.661546+00:00",
   "scope_note": "집계는 공개 랭킹 페이지에서 수집된 플레이어만 포함합니다. 전체 길드 전투력으로 단정할 수 없습니다.",
   "snapshots": [
     {
@@ -39547,7 +39547,7 @@
     },
     {
       "date": "2026-12-16",
-      "captured_at": "2026-12-15T22:44:16.236870+00:00",
+      "captured_at": "2026-12-16T14:00:16.661546+00:00",
       "server_id": 139,
       "source_url": "https://lastasylum.gg/en/leaderboard/servers/139/heroes",
       "source_player_count": 100,
